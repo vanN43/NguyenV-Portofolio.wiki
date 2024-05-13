@@ -2,7 +2,7 @@ Welcome to the NguyenV-Portofolio wiki!
 This is the place for you to learn about things in Java such as 
 
 This Wiki will cover:
-* Searching Algorithms
+* [Searching Algorithms](https://github.com/vanN43/NguyenV-Portofolio/wiki/Searching-Algorithms)
 * Sorting Algorithms
 * Abstract Data Classes
 * Subclasses and Inheritance
