@@ -5,7 +5,7 @@ This Wiki will cover:
 * [Searching Algorithms](https://github.com/vanN43/NguyenV-Portofolio/wiki/Searching-Algorithms)
 * [Sorting Algorithms](https://github.com/vanN43/NguyenV-Portofolio/wiki/Sorting-Algorithms)
 * [Abstract Data Classes](https://github.com/vanN43/NguyenV-Portofolio/wiki/Abstract-Data-Classes)
-* Subclasses and Inheritance
+* [Subclasses and Inheritance](https://github.com/vanN43/NguyenV-Portofolio/wiki/Subclasses-and-Inheritance)
 * UML Diagrams
 * Software Testing
 
