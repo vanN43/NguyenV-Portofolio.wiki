@@ -6,28 +6,28 @@ In Java, there is no element of an array with an index of -1. That's why it's co
 # Linear search
 Linear search is a simple algorithm to implement. It iterates through the elements in a for loop, determining if the element matches with the key. By convention, the index of first element that was found to match the key is returned.
 
-    // Example of linear search
-    public int findInArr (int key) {
-      for (int i = 0; i < arr.length; i++) {
-         if (arr[i] == key) {
-            return i;
-         }
-      }
-      return -1; // if no element was found, return -1
-    }
+	// Example of linear search
+	public int findInArr(int key) {
+		for (int i = 0; i < arr.length; i++) {
+			if (arr[i] == key) {
+				return i;
+			}
+		}
+		return -1; // if no element was found, return -1
+	}
 
-    // Remember that there is no need to create a variable to save the index
-    // This works the same way, but there's unnecessary code
-    public int findInArr (int key) {
-      int index = -1;
-      for (int i = 0; i < arr.length; i++) {
-         if (arr[i] == key) {
-            index = i;
-            break;
-         }
-      }
-      return index;
-    }
+	// Remember that there is no need to create a variable to save the index
+	// This works the same way, but there's unnecessary code
+	public int findInArr(int key) {
+		int index = -1;
+		for (int i = 0; i < arr.length; i++) {
+			if (arr[i] == key) {
+				index = i;
+				break;
+			}
+		}
+		return index;
+	}
 
 # Binary search
 Binary search does not iterate through every element in the array. Instead it divides the space inside the array that is searching in. An important thing about binary search is that it requires the list to be sorted.
