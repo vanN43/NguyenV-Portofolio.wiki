@@ -54,5 +54,6 @@ Then we find the element at the middle of the space in the array that is not ign
 		return -1;
 	}
 
-Demonstration of binary search, courtesy of brilliant.org
+A demonstration of binary search, courtesy of brilliant.org
+
 ![](https://d18l82el6cdm1i.cloudfront.net/uploads/bePceUMnSG-binary_search_gif.gif)
