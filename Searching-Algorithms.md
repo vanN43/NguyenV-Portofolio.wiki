@@ -1,4 +1,3 @@
-# On the search of those algorithms
 Searching algorithms are used to find a specific element in a collection of elements. The key is what is inputted to find the element. For  example, if you may want find a Dog object with the breed "Golden retriever", the String "Golden retriever" would be the key.
 
 In Java, there is no element of an array with an index of -1. That's why it's common to return -1 when no element is found. When calling searching algorithms, remember to check if what is returned is -1, because you will get an error for accessing an element at an invalid index!
