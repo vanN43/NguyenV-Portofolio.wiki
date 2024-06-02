@@ -29,7 +29,7 @@ This sorting algorithm works by comparing adjacent elements and swapping them if
          }
       }
 
-A visual of the bubbling that occurs in bubble sort. Courtesy of Wikimedia commons
+A visual of the bubbling that occurs in bubble sort is down below. Courtesy of Wikimedia commons
 
 ***
 
@@ -52,7 +52,7 @@ This sorting algorithm separates the array into a sorted section and an unsorted
          }
       }
 
-A visual of selection sort selecting below, courtesy of Wikimedia commons.
+A visual of selection sort selecting down below, courtesy of Wikimedia commons.
 
 ***
 
