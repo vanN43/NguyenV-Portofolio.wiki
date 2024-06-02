@@ -9,8 +9,8 @@ The **_abstract_** keyword is used to make abstract classes and methods in those
         }
         public abstract void aMethod(); // empty, to be implemented in subclasses
         public void aMethod2() {
-            // normal methods can be defined in this class
-            // and can be overridden in subclasses
+            // normal methods can be implemented in this class
+            // you may choose to override them in subclasses or not
         }
     }
     class ScholarlyExample extends Example {
