@@ -12,3 +12,32 @@ The diagram below is a [UML Diagram](https://github.com/vanN43/NguyenV-Portofoli
 ***
 
 Here is an implementation of the diagram.
+      class Food { // the superclass of Fries and Sandwich
+         String name;
+         int calories;
+         public Food (String n, int c) {
+            name = n;
+            calories = c;
+         }
+         public void getEaten() {
+         }
+      }
+      // to extend a class, use the extends keyword
+      class Fries extends Food {
+         // name and calories do not have to be mentioned here
+         public Fries (String n, int c) {
+            super(n, c); // use super to do the actions of the constructor of Food
+         }
+         // a Fries object can still call getEaten()
+      }
+      class Sandwich extends Food {
+         Food[] ingredients;
+         public Sandwich (String n, int c, Food[] i) {
+            super(n, c);
+            ingredients = i; // Only Sandwich class has the variable ingredients
+         }
+         public void getEaten (int numParts) {
+            // pretend that you can eat only some parts of a sandwich
+            // if numParts == 2, you eat two ingredients or layers
+         }
+      }
