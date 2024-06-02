@@ -7,6 +7,8 @@ Here are the definitions of some terms:
 The diagram below is a [UML Diagram](https://github.com/vanN43/NguyenV-Portofolio/wiki/UML-Diagrams) of two subclasses extending a superclass.
 ***
 
-![Untitled Diagram drawio](https://github.com/vanN43/NguyenV-Portofolio/assets/159042436/73e44c81-34eb-44ea-b81a-7728f4b69a6b)
+![Untitled Diagram drawio (1)](https://github.com/vanN43/NguyenV-Portofolio/assets/159042436/fb8166de-e65f-4066-9c26-809157f8139a)
 
+***
 
+Here is an implementation of the diagram.
