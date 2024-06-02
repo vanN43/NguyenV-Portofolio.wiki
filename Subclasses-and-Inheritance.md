@@ -12,6 +12,7 @@ The diagram below is a [UML Diagram](https://github.com/vanN43/NguyenV-Portofoli
 ***
 
 Here is an implementation of the diagram.
+
       class Food { // the superclass of Fries and Sandwich
          String name;
          int calories;
@@ -41,3 +42,7 @@ Here is an implementation of the diagram.
             // if numParts == 2, you eat two ingredients or layers
          }
       }
+
+You can do two things to a method of a superclass:
+* override - implement a method with the SAME name and arguments as the method in superclass (ex. getEaten())
+* overload - implement a method with the SAME name but DIFFERENT arguments (ex. getEaten(int))
