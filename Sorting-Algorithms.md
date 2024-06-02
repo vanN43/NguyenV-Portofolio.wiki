@@ -29,6 +29,12 @@ This sorting algorithm works by comparing adjacent elements and swapping them if
          }
       }
 
+A visual of the bubbling that occurs in bubble sort. Courtesy of Wikimedia commons
+
+***
+
+![](https://upload.wikimedia.org/wikipedia/commons/5/54/Sorting_bubblesort_anim.gif)
+
 # Selection Sort
 This sorting algorithm separates the array into a sorted section and an unsorted section. It gets elements in the unsorted section and puts them where they should be in the sorted section. In the case of ascending order, it keeps finding the smallest element in the unsorted section and adds it to the end of the sorted section. Selection sort does less swapping than bubble sort as it does not swap adjacent elements.
 
@@ -45,3 +51,9 @@ This sorting algorithm separates the array into a sorted section and an unsorted
             swap(arr, j, indexOfSmallest); // add the smallest to the sorted section
          }
       }
+
+A visual of selection sort selecting below, courtesy of Wikimedia commons.
+
+***
+
+![](https://upload.wikimedia.org/wikipedia/commons/3/3e/Sorting_selection_sort_anim.gif)
