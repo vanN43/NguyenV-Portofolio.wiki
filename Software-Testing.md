@@ -1,1 +1,25 @@
-this.
+It's important to test code so that you know that it works. Unit testing is a way of testing code that splits the code into many different code segments. Each code segment is a unit and each unit is tested separately. A unit can be a single method of a class for example. Unit testing is a great way to identify the locations of bugs.
+
+In Java, you can import JUnit to start unit testing. However, you may need to install JUnit into your IDE first. JUnit creates a Test File for a single class. For instance, a Planet class will have a PlanetTest class. In the PlanetTest class is the following imports.
+
+      import org.junit.Assert;
+      import static org.junit.Assert.*;
+      import org.junit.Before;
+      import org.junit.Test;
+
+Here are the steps to test a method.
+* You must write a standard public void method and add _**@Test**_ at the beginning. You may create a public void method with _**@Before**_ to initialize objects/variables first.
+
+      public class PlanetTest {
+            Planet p;
+            @Before public void setUp() {
+               p = new Planet();
+            }
+            
+            @Test public void testAddBlock() { // test the method addBlock()
+               p.addBlock(new WaterBlock("Water", 300));
+               Assert.assertEquals(p.getBlocks.get(1).getVolume(), 300); // check if volume of water is 300
+               p.addBlock(new WaterBlock("Water", 500));
+               Assert.assertEquals(p.getBlocks.get(1).getVolume(), 800); // check if volume of water is 800
+            }
+      }
