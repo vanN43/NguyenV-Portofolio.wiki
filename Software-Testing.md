@@ -9,7 +9,18 @@ In Java, you can import JUnit to start unit testing. However, you may need to in
 
 Here are the steps to test a method.
 * You must write a standard public void method and add _**@Test**_ at the beginning. You may create a public void method with _**@Before**_ to initialize objects/variables first.
+* Use Assert to test if specific values are reached.
+  * Assert.assertEquals(), 1st parameter is a method that returns a value, 2nd parameter is the value you'd expect if the program worked correctly. The test passes when the 1st is equal to the 2nd.
+  * You may add a 3rd parameter to assertEquals() for the amount of precision for decimal values, eg. 0.1, 0.01
+  * Assert.assertTrue(), 1st parameter is a method that returns a BOOLEAN (true/false), the test passes if what is returned is TRUE
+  * Assert.assertNotEquals(), same as assertEquals() except the test passes when the 1st parameter is NOT equal to the 2nd
+  * Assert.assertFalse(), same as assertTrue() except the test passes if what is returned is FALSE
+* When you run the file (no need for main method) you will see which tests failed and which tests passed.
 
+      import org.junit.Assert;
+      import static org.junit.Assert.*;
+      import org.junit.Before;
+      import org.junit.Test;
       public class PlanetTest {
             Planet p;
             @Before public void setUp() {
