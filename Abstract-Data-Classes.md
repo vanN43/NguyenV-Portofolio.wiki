@@ -1,4 +1,4 @@
-The concept of abstraction in Java is storing data in ways that are hidden to users of the program. You may be aware of the primitive data types: int, char, long, double, etc. However, String is not a primitive data type, because whenever you make a String, Java creates a hidden object out of the String class. You can call methods from your String variable. This makes String an abstract data type (ADT) instead of a primitive one.
+The concept of abstraction in Java is storing data in ways that are hidden to users of the program. You may be aware of the primitive data types: int, char, long, double, etc. However, String is not a primitive data type, because whenever you make a String, Java creates a hidden object out of the String class. You can call methods from your String variable. Because the inner workings of String is hidden to you and users of the program, String is an abstract data class.
 
 Whenever you create a variable that is not of a primitive data type, you are using an abstract data class. 
 
