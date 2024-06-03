@@ -47,3 +47,8 @@ Here is an implementation of the diagram.
 You can do two things to a method of a superclass:
 * override - implement a method with the SAME name and arguments as the method in superclass (ex. getEaten())
 * overload - implement a method with the SAME name but DIFFERENT arguments (ex. getEaten(int))
+
+You can also make an object of one class to be the type of another class, as long as the former extends the latter:
+
+      Food fries = new Fries(); // works
+      Fries sandwich = new Food(); // doesn't work
