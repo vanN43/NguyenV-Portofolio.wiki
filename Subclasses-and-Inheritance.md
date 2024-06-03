@@ -23,7 +23,7 @@ Here is an implementation of the diagram.
          public void getEaten() {
          }
       }
-      // to extend a class, use the extends keyword
+
       class Fries extends Food {
          // name and calories do not have to be mentioned here
          public Fries (String n, int c) {
@@ -31,11 +31,12 @@ Here is an implementation of the diagram.
          }
          // a Fries object can still call getEaten()
       }
+
       class Sandwich extends Food {
          Food[] ingredients;
          public Sandwich (String n, int c, Food[] i) {
             super(n, c);
-            ingredients = i; // Only Sandwich class has the variable ingredients
+            ingredients = i;
          }
          public void getEaten (int numParts) {
             // pretend that you can eat only some parts of a sandwich
