@@ -1,4 +1,4 @@
-Java is an object-oriented programming (OOP) language, meaning most data is stored in objects that are derived in classes. Classes in Java can inherit variables and methods from other classes. This phenomenon is known as inheritance.
+Java is an object-oriented programming (OOP) language, meaning most data is stored in objects that are derived from classes. Classes in Java can inherit variables and methods from other classes. This phenomenon is known as inheritance.
 
 Here are the definitions of some terms:
 * superclass - the class to be inherited from, basically the parent class
