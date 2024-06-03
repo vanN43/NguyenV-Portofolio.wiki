@@ -8,6 +8,13 @@ Sorting algorithms that are "in-place" sort arrays without making copies of them
          arr[i] = temp;
       }
 
+Here are some sorting algorithms you can learn about. We will be teaching you two of them.
+* Bubble sort
+* Insertion sort
+* Selection sort
+* Gnome sort
+* Merge sort
+
 # Bubble Sort
 This sorting algorithm works by comparing adjacent elements and swapping them if they are out of order. In the case of ascending order, bubble sort would shift the greatest integer by swapping it with elements to the right of it until the greatest integer is at the end of the array.  It then goes back to start to do the same thing again with the next greatest integer. It keeps swapping until every element is in the right order.
 
