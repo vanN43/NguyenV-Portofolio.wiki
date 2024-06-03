@@ -2,24 +2,22 @@ Abstract classes are basically template classes that a programmer can design. Yo
 
 The **_abstract_** keyword is used to make abstract classes and methods in those classes. Methods that are abstract must be implemented in subclasses that extend the class. 
 
-    abstract class Example {
-        protected int num;
-        public Example (int n) {
-            num = n;
+    abstract class Animal {
+        protected String species;
+        public Animal (String s) {
+            species = s;
         }
-        public abstract void aMethod(); // empty, to be implemented in subclasses
-        public void aMethod2() {
-            // normal methods can be implemented in this class
-            // you may choose to override them in subclasses or not
-        }
+        public abstract void eat();
+        // you dont know what an animal eats, because different animals have different diets
+        // so leave eat() abstract
     }
-    class ScholarlyExample extends Example {
-        protected String intellectualSentence;
-        public ScholarlyExample(int n, String iS) {
-            super(n); // do the same operations as the constructor of superclass, Example
-            intellectualSentence = iS;
+    class Dog extends Animal {
+        String breed;
+        public Dog(String s, String b) {
+            super(s); // do the same actions as the constructor of superclass, Example
+            breed = b;
         }
-        public void aMethod() {
-            System.out.println("This Example is very intellectual because "+intellectualSentence);
+        public void eat() {
+            // the dog eats meat
         }
     }
